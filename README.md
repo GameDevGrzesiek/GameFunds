@@ -11,7 +11,7 @@ As always — these are my notes, not legal or financial advice. Deals differ wi
 ## 1. The Database
 
 ### a) [Game Funding Directory](https://github.com/GameDevGrzesiek/GameFunds/blob/main/GameFundingDirectory.md)
-225+ publishers, VC funds, developer-run funds, platform programs and public grants worldwide — with pitch links, contacts, budget ranges and notes.
+460+ publishers, VC funds, developer-run funds, platform programs and public grants worldwide — with pitch links, contacts, budget ranges and notes.
 
 ## 2. Guides
 

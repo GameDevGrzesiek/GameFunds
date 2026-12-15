@@ -11,7 +11,7 @@ Jak zawsze — to są moje notatki, a nie porada prawna czy finansowa. Każda um
 ## 1. Baza danych
 
 ### a) [Game Funding Directory](https://github.com/GameDevGrzesiek/GameFunds/blob/main/GameFundingDirectory.md) (EN)
-Ponad 225 wydawców, funduszy VC, funduszy deweloperskich, programów platform i grantów publicznych z całego świata — z linkami do zgłaszania gier, kontaktami, widełkami budżetów i notatkami.
+Ponad 460 wydawców, funduszy VC, funduszy deweloperskich, programów platform i grantów publicznych z całego świata — z linkami do zgłaszania gier, kontaktami, widełkami budżetów i notatkami.
 
 ## 2. Poradniki
 
