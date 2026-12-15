@@ -636,6 +636,8 @@
 - [Steam Asset Creator](https://www.steamassetcreator.com/) (Supantha Paul) — generates Steam graphic assets from key art + logo
 - [Press Kitty](https://impress.games/press-kitty) (Impress Games) — accessible presskit builder
 
+- [Indiely](https://getindiely.com/) — free Steam store-page analysis, capsule artwork tools, revenue scenarios, and launch checklists
+
 **Watching & listening:**
 - [Business of Videogames Podcast](https://open.spotify.com/show/5p1x8yXzt2gleBaw4Ic6Ak) (Shams Jorjani / Fernando Rizo) — for indies releasing on Steam
 - [Jonas Tyroller](https://www.youtube.com/@JonasTyroller) — game-dev-focused video series
